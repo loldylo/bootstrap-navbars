@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Five Bootstrap Navbars - ICS 314</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Your stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Inline necessary customizations for demo clarity; move to style.css for assignments! */
+    .boardroom-navbar { background-color: #133B40; }
+    .boardroom-navbar .nav-link, .boardroom-navbar .navbar-brand, .boardroom-navbar .btn {color: white !important;}
+    .morningbrew-menu .nav-item {padding-left: 1rem; padding-right: 1rem; padding-top:2px; padding-bottom:0.5rem; color: #E33E19; font-family: 'Helvetica Neue', Arial, sans-serif; font-weight:300; font-size:18px; cursor:pointer!important;}
+    .morningbrew-menu .nav-item.active {padding-top: 0px; color: black;}
+    .buzzs-navbar { background-color: rgb(48,73,95); color: white; }
+    .buzzs-navbar .nav-link, .buzzs-navbar h4 {color: white !important;}
+    .alohabeer-shop-link { color: #EDC601 !important;}
+    .dukes-navbar { background-color: #017574; color: white; }
+    .dukes-navbar .nav-link { color: white !important;}
+    .dukes-navbar .order-link { color: #F1A228 !important;}
+  </style>
+</head>
+<body class="bg-light">
+
+<!-- BOARDROOM NAVBAR -->
+<div class="container-fluid px-0 boardroom-navbar">
+  <nav class="navbar navbar-expand-lg bg-gradient">
+    <div class="container d-flex align-items-center">
+      <ul class="nav justify-content-start flex-grow-1">
+        <li>
+          <a class="navbar-brand" href="#"><i class="bi bi-instagram"></i></a>
+        </li>
+      </ul>
+      <ul class="nav justify-content-center flex-grow-1">
+        <li>
+          <img src="experience-bootstrap-navbars-board-room-logo.png" alt="Boardroom Logo" height="50">
+        </li>
+      </ul>
+      <ul class="nav justify-content-end flex-grow-1">
+        <li>
+          <button class="btn btn-dark">Menu</button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+<br>
+
+<!-- MORNING BREW NAVBAR -->
+<div>
+  <div class="navbar navbar-expand-lg bg-light py-2">
+    <div class="container">
+      <div class="mx-auto navbar-nav">
+        <img src="experience-bootstrap-navbars-morning-brew-logo.png" alt="Morning Brew Logo" height="50">
+      </div>
+    </div>
+  </div>
+  <div class="navbar navbar-expand-lg bg-light sticky-top">
+    <div class="container">
+      <div class="mx-auto navbar-nav morningbrew-menu" style="width:100%; display:flex; justify-content:center;">
+        <div class="nav-item border-1 border-top border-dark active border-3">Home</div>
+        <div class="nav-item border-1 border-top border-dark">Order Online</div>
+        <div class="nav-item border-1 border-top border-dark">Menus</div>
+        <div class="nav-item border-1 border-top border-dark">Locations</div>
+        <div class="nav-item border-1 border-top border-dark">About</div>
+        <div class="nav-item border-1 border-top border-dark">Shop</div>
+        <div class="nav-item border-1 border-top border-dark">Contact</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<br>
+
+<!-- BUZZ'S NAVBAR -->
+<div class="container-fluid px-0 buzzs-navbar">
+  <nav class="navbar navbar-expand-lg bg-gradient">
+    <div class="container py-3">
+      <ul class="nav justify-content-start align-items-center flex-grow-1">
+        <li><h4 class="px-2 m-0">LUNCH</h4></li>
+        <li><h4 class="px-2 m-0">DINNER</h4></li>
+        <li><h4 class="px-2 m-0">DRINKS & PUPU</h4></li>
+      </ul>
+      <ul class="nav justify-content-center flex-grow-1">
+        <li>
+          <img src="experience-bootstrap-navbars-buzzs-logo.png" alt="Buzz's Logo" height="70">
+        </li>
+      </ul>
+      <ul class="nav justify-content-end align-items-center flex-grow-1">
+        <li><h4 class="px-2 m-0">ABOUT</h4></li>
+        <li><h4 class="px-2 m-0">LOCATION</h4></li>
+        <li><h4 class="px-2 m-0">SHOP</h4></li>
+        <li><h4 class="px-2 m-0"><i class="bi bi-cart"></i></h4></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+<br>
+
+<!-- ALOHA BEER NAVBAR -->
+<div class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="experience-bootstrap-navbars-aloha-beer-logo.png" width="110" alt="Aloha Beer Logo">
+    </a>
+    <div class="nav justify-content-center flex-grow-1">
+      <a class="nav-link" href="#">Locations &amp; Menus</a>
+      <a class="nav-link" href="#">Events</a>
+      <a class="nav-link" href="#">Brewery</a>
+      <a class="nav-link alohabeer-shop-link" href="#">Shop</a>
+    </div>
+    <div class="nav justify-content-end">
+      <a class="nav-link" href="#">Account</a>
+      <a class="nav-link" href="#"><i class="bi bi-search"></i> Search</a>
+      <a class="nav-link" href="#"><i class="bi bi-cart3"></i> Cart</a>
+    </div>
+  </div>
+</div>
+
+<br>
+
+<!-- DUKE'S WAIKIKI NAVBAR -->
+<div class="container-fluid px-0 dukes-navbar">
+  <nav class="navbar">
+    <div class="container d-flex align-items-center">
+      <ul class="nav justify-content-start flex-grow-1">
+        <li>
+          <img src="experience-bootstrap-navbars-dukes-logo.png" alt="Duke's Waikiki Logo" width="200">
+        </li>
+      </ul>
+      <ul class="nav justify-content-end flex-grow-1 align-items-center">
+        <li><a class="nav-link" href="#">MENUS</a></li>
+        <li><a class="nav-link" href="#">DUKE</a></li>
+        <li><a class="nav-link" href="#">SHOP</a></li>
+        <li><a class="nav-link" href="#">JOIN OUR TEAM</a></li>
+        <li><a class="nav-link" href="#">CONTACT</a></li>
+        <li><a class="nav-link order-link" href="#">ORDER TAKEOUT & DELIVERY</a></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+</body>
+</html>
